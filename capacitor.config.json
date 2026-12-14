@@ -1,0 +1,8 @@
+{
+  "appId": "com.ejemplo.luaustudio",
+  "appName": "Luau Studio",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  }
+}
